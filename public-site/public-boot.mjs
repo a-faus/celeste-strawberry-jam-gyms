@@ -16,7 +16,7 @@ const gym = GYMS[gymKey];
 const MODE = 'strawberry-jam';
 const NAMESPACE = 'public-celeste-ranked-v1';
 const MANIFEST_URL = './package-manifest.json?strawberry-jam-runtime-v1';
-const MOD_MANIFEST_URL = './strawberry-package-manifest.json?strawberry-jam-gyms-v3';
+const MOD_MANIFEST_URL = './strawberry-package-manifest.json?strawberry-jam-gyms-v4';
 const DISPLAY_NAME = `Strawberry Jam ${gym.label} Gym`;
 const status = document.querySelector('#status');
 const progress = document.querySelector('#progress');
@@ -414,9 +414,10 @@ async function installOfficialMod(modsFolder, legacyMods, pkg, index, count) {
   status.textContent = index === 0
     ? `Downloading the ${DISPLAY_NAME} map from its listed source…`
     : `Downloading required helper ${index} of ${count - 1}: ${pkg.label}…`;
+  const fetchUrl = pkg.downloadUrl || pkg.url;
   let response;
-  try { response = await fetch(pkg.downloadUrl, {cache:'no-cache'}); }
-  catch (error) { throw new Error(`Could not reach the official ${pkg.label} download at ${pkg.downloadUrl}: ${error?.message || String(error)}`); }
+  try { response = await fetch(fetchUrl, {cache:'no-cache'}); }
+  catch (error) { throw new Error(`Could not reach the ${pkg.downloadUrl ? 'official' : 'launcher'} ${pkg.label} package at ${fetchUrl}: ${error?.message || String(error)}`); }
   if (!response.ok) throw new Error(`${pkg.label} download failed (${response.status}). Please retry.`);
   const bytes = await response.arrayBuffer();
   if (bytes.byteLength !== pkg.size) throw new Error(`${pkg.label} download was incomplete. Please retry.`);

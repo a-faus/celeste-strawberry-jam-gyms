@@ -133,6 +133,7 @@ def main() -> None:
     assert "await xxHashHex(bytes)" in boot
     assert "await removeObsoleteMods(modsFolder, mods)" in boot
     assert "await installOfficialMod(modsFolder, legacyMods, mods[i], i, mods.length)" in boot
+    assert "const fetchUrl = pkg.downloadUrl || pkg.url" in boot
     assert "Strawberry Jam" in boot
     saves = (SITE / "shared-saves.mjs").read_text(encoding="utf-8")
     assert "strawberry-jam" in saves
