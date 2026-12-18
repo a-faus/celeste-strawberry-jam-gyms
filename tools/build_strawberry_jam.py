@@ -31,34 +31,37 @@ class _NoRedirect(urllib.request.HTTPRedirectHandler):
 
 
 def cors_download_url(source_url: str) -> str:
-    """Resolve GameBanana's first CDN hop for browser CORS compatibility.
+    """Resolve the final GameBanana file-cache URL for browser CORS compatibility.
 
-    MMDL links currently add an extra redirect through a host without an
-    Access-Control-Allow-Origin header. The first `files.gamebanana.com`
-    redirect has CORS headers and leads to the same official file cache.
+    GameBanana's MMDL and files hosts redirect through a filecache host. The
+    intermediate redirect lacks Access-Control-Allow-Origin, while the final
+    file response allows cross-origin fetches. Resolve redirects during build
+    time so the browser fetch starts at that final official CDN URL.
     """
-    request = urllib.request.Request(
-        source_url,
-        method="HEAD",
-        headers={
-            "Origin": "https://a-faus.github.io",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/125 Safari/537.36",
-        },
-    )
     opener = urllib.request.build_opener(_NoRedirect())
-    try:
-        response = opener.open(request, timeout=30)
-    except urllib.error.HTTPError as error:
-        response = error
-    location = response.headers.get("Location")
-    allow_origin = response.headers.get("Access-Control-Allow-Origin")
-    if response.code not in {301, 302, 303, 307, 308} or not location:
-        raise ValueError(f"Official package URL did not return a CDN redirect: {source_url}")
-    resolved = urllib.parse.urljoin(source_url, location)
-    host = urllib.parse.urlparse(resolved).hostname or ""
-    if host != "files.gamebanana.com" or allow_origin not in {"*", "https://a-faus.github.io"}:
-        raise ValueError(f"Official package URL has no browser-readable CDN redirect: {source_url}")
-    return resolved
+    current_url = source_url
+    headers = {
+        "Origin": "https://a-faus.github.io",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/125 Safari/537.36",
+    }
+    for _ in range(6):
+        request = urllib.request.Request(current_url, method="HEAD", headers=headers)
+        try:
+            response = opener.open(request, timeout=30)
+        except urllib.error.HTTPError as error:
+            response = error
+        if response.code in {301, 302, 303, 307, 308}:
+            location = response.headers.get("Location")
+            if not location:
+                break
+            current_url = urllib.parse.urljoin(current_url, location)
+            continue
+        host = urllib.parse.urlparse(current_url).hostname or ""
+        allow_origin = response.headers.get("Access-Control-Allow-Origin")
+        if response.code == 200 and re.fullmatch(r"filecache\d+\.gamebanana\.com", host) and allow_origin in {"*", "https://a-faus.github.io"}:
+            return current_url
+        break
+    raise ValueError(f"Official package URL has no browser-readable file-cache URL: {source_url}")
 
 
 def semver(value: str) -> tuple[int, ...]:
