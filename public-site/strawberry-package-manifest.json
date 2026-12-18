@@ -1,0 +1,654 @@
+{
+  "version": "strawberry-jam-gyms-v1",
+  "source": "https://gamebanana.com/mods/424541",
+  "runtimeVersion": "1.6771.0",
+  "requiredModCount": 53,
+  "requiredMods": [
+    {
+      "id": "sj-strawberryjam2021-1.0.13",
+      "name": "StrawberryJam2021",
+      "file": "StrawberryJam2021.zip",
+      "label": "StrawberryJam2021",
+      "version": "1.0.13",
+      "minimumVersion": "1.0.13",
+      "url": "https://gamebanana.com/mmdl/1823799",
+      "size": 94225580,
+      "xxHash": "4a5ee81c42b7e433"
+    },
+    {
+      "id": "sj-strawberryjam2021assets-1.0.1",
+      "name": "StrawberryJam2021Assets",
+      "file": "StrawberryJam2021Assets.zip",
+      "label": "StrawberryJam2021Assets",
+      "version": "1.0.1",
+      "minimumVersion": "1.0.1",
+      "url": "https://gamebanana.com/mmdl/941090",
+      "size": 91062907,
+      "xxHash": "d4dfd9d42f168c10"
+    },
+    {
+      "id": "sj-strawberryjam2021audioa-1.0.4",
+      "name": "StrawberryJam2021AudioA",
+      "file": "StrawberryJam2021AudioA.zip",
+      "label": "StrawberryJam2021AudioA",
+      "version": "1.0.4",
+      "minimumVersion": "1.0.4",
+      "url": "https://gamebanana.com/mmdl/1060720",
+      "size": 318011755,
+      "xxHash": "acb91335b7aa0b99"
+    },
+    {
+      "id": "sj-strawberryjam2021audiob-1.0.0",
+      "name": "StrawberryJam2021AudioB",
+      "file": "StrawberryJam2021AudioB.zip",
+      "label": "StrawberryJam2021AudioB",
+      "version": "1.0.0",
+      "minimumVersion": "1.0.0",
+      "url": "https://gamebanana.com/mmdl/937262",
+      "size": 318382262,
+      "xxHash": "73ef9516663cda66"
+    },
+    {
+      "id": "sj-strawberryjam2021audioc-1.0.1",
+      "name": "StrawberryJam2021AudioC",
+      "file": "StrawberryJam2021AudioC.zip",
+      "label": "StrawberryJam2021AudioC",
+      "version": "1.0.1",
+      "minimumVersion": "1.0.1",
+      "url": "https://gamebanana.com/mmdl/1060721",
+      "size": 317738998,
+      "xxHash": "3b296c7031db52ba"
+    },
+    {
+      "id": "sj-adventurehelper-1.6.0",
+      "name": "AdventureHelper",
+      "file": "AdventureHelper.zip",
+      "label": "AdventureHelper",
+      "version": "1.6.0",
+      "minimumVersion": "1.5.8",
+      "url": "https://gamebanana.com/mmdl/1274886",
+      "size": 88955,
+      "xxHash": "0b8a1cbdd6e54a9b"
+    },
+    {
+      "id": "sj-anonhelper-1.1.1",
+      "name": "Anonhelper",
+      "file": "Anonhelper.zip",
+      "label": "Anonhelper",
+      "version": "1.1.1",
+      "minimumVersion": "1.0.9",
+      "url": "https://gamebanana.com/mmdl/1274894",
+      "size": 322423,
+      "xxHash": "bdcce187c9e25780"
+    },
+    {
+      "id": "sj-batteries-1.1.4",
+      "name": "Batteries",
+      "file": "Batteries.zip",
+      "label": "Batteries",
+      "version": "1.1.4",
+      "minimumVersion": "1.1.3",
+      "url": "https://gamebanana.com/mmdl/1148461",
+      "size": 94600,
+      "xxHash": "18045f1ed3aab7a0"
+    },
+    {
+      "id": "sj-bgswitch-1.2.2",
+      "name": "BGswitch",
+      "file": "BGswitch.zip",
+      "label": "BGswitch",
+      "version": "1.2.2",
+      "minimumVersion": "1.2.2",
+      "url": "https://gamebanana.com/mmdl/868929",
+      "size": 29096,
+      "xxHash": "c59aa5bd3873b657"
+    },
+    {
+      "id": "sj-bouncehelper-1.14.1",
+      "name": "BounceHelper",
+      "file": "BounceHelper.zip",
+      "label": "BounceHelper",
+      "version": "1.14.1",
+      "minimumVersion": "1.6.2",
+      "url": "https://gamebanana.com/mmdl/1795363",
+      "size": 430162,
+      "xxHash": "3c9bef3ab13a7034"
+    },
+    {
+      "id": "sj-brokemiahelper-1.8.5",
+      "name": "BrokemiaHelper",
+      "file": "BrokemiaHelper.zip",
+      "label": "BrokemiaHelper",
+      "version": "1.8.5",
+      "minimumVersion": "1.7.2",
+      "url": "https://gamebanana.com/mmdl/1562484",
+      "size": 386366,
+      "xxHash": "1a76f617f3fa0d57"
+    },
+    {
+      "id": "sj-canyonhelper-1.1.6",
+      "name": "CanyonHelper",
+      "file": "CanyonHelper.zip",
+      "label": "CanyonHelper",
+      "version": "1.1.6",
+      "minimumVersion": "1.1.4",
+      "url": "https://gamebanana.com/mmdl/1652821",
+      "size": 4454892,
+      "xxHash": "c5a0133a97b6f250"
+    },
+    {
+      "id": "sj-cavernhelper-1.3.7",
+      "name": "CavernHelper",
+      "file": "CavernHelper.zip",
+      "label": "CavernHelper",
+      "version": "1.3.7",
+      "minimumVersion": "1.3.6",
+      "url": "https://gamebanana.com/mmdl/1115585",
+      "size": 133823,
+      "xxHash": "c8e0354f3a424f51"
+    },
+    {
+      "id": "sj-cherryhelper-1.8.2",
+      "name": "CherryHelper",
+      "file": "CherryHelper.zip",
+      "label": "CherryHelper",
+      "version": "1.8.2",
+      "minimumVersion": "1.7.1",
+      "url": "https://gamebanana.com/mmdl/1471329",
+      "size": 1344762,
+      "xxHash": "3ea953a8801652a0"
+    },
+    {
+      "id": "sj-collabutils2-1.13.7",
+      "name": "CollabUtils2",
+      "file": "CollabUtils2.zip",
+      "label": "CollabUtils2",
+      "version": "1.13.7",
+      "minimumVersion": "1.10.11",
+      "url": "https://gamebanana.com/mmdl/1914290",
+      "size": 5407794,
+      "xxHash": "8abf600a28e9fe3f"
+    },
+    {
+      "id": "sj-coloredlights-1.2.0",
+      "name": "ColoredLights",
+      "file": "ColoredLights.zip",
+      "label": "ColoredLights",
+      "version": "1.2.0",
+      "minimumVersion": "1.1.2",
+      "url": "https://gamebanana.com/mmdl/1286483",
+      "size": 200,
+      "xxHash": "ccbc64f7f8deff5d"
+    },
+    {
+      "id": "sj-communalhelper-1.25.10",
+      "name": "CommunalHelper",
+      "file": "CommunalHelper.zip",
+      "label": "CommunalHelper",
+      "version": "1.25.10",
+      "minimumVersion": "1.14.5",
+      "url": "https://gamebanana.com/mmdl/1834781",
+      "size": 20252005,
+      "xxHash": "086cc99978ed1933"
+    },
+    {
+      "id": "sj-contorthelper-1.5.5",
+      "name": "ContortHelper",
+      "file": "ContortHelper.zip",
+      "label": "ContortHelper",
+      "version": "1.5.5",
+      "minimumVersion": "1.5.5",
+      "url": "https://gamebanana.com/mmdl/544071",
+      "size": 140727,
+      "xxHash": "075ac8f66079dc61"
+    },
+    {
+      "id": "sj-crystallinehelper-1.17.3",
+      "name": "CrystallineHelper",
+      "file": "CrystallineHelper.zip",
+      "label": "CrystallineHelper",
+      "version": "1.17.3",
+      "minimumVersion": "1.14.0",
+      "url": "https://gamebanana.com/mmdl/1821251",
+      "size": 659906,
+      "xxHash": "01f0eaca9fde921b"
+    },
+    {
+      "id": "sj-disposabletheo-1.0.6",
+      "name": "DisposableTheo",
+      "file": "DisposableTheo.zip",
+      "label": "DisposableTheo",
+      "version": "1.0.6",
+      "minimumVersion": "1.0.6",
+      "url": "https://gamebanana.com/mmdl/929736",
+      "size": 12901,
+      "xxHash": "c5fad1d2fbadd0a6"
+    },
+    {
+      "id": "sj-djmaphelper-1.13.4",
+      "name": "DJMapHelper",
+      "file": "DJMapHelper.zip",
+      "label": "DJMapHelper",
+      "version": "1.13.4",
+      "minimumVersion": "1.13.2",
+      "url": "https://gamebanana.com/mmdl/1036311",
+      "size": 433079,
+      "xxHash": "4a4929ba32ffc38b"
+    },
+    {
+      "id": "sj-eeveehelper-1.12.6",
+      "name": "EeveeHelper",
+      "file": "EeveeHelper.zip",
+      "label": "EeveeHelper",
+      "version": "1.12.6",
+      "minimumVersion": "1.5.3",
+      "url": "https://gamebanana.com/mmdl/1805368",
+      "size": 220091,
+      "xxHash": "fda3cbe853c3662d"
+    },
+    {
+      "id": "sj-emhelper-1.3.0",
+      "name": "EmHelper",
+      "file": "EmHelper.zip",
+      "label": "EmHelper",
+      "version": "1.3.0",
+      "minimumVersion": "1.2.1",
+      "url": "https://gamebanana.com/mmdl/1276766",
+      "size": 186110,
+      "xxHash": "e6ee4a9e1c495090"
+    },
+    {
+      "id": "sj-extendedvariantmode-0.51.3",
+      "name": "ExtendedVariantMode",
+      "file": "ExtendedVariantMode.zip",
+      "label": "ExtendedVariantMode",
+      "version": "0.51.3",
+      "minimumVersion": "0.26.9",
+      "url": "https://gamebanana.com/mmdl/1914263",
+      "size": 506228,
+      "xxHash": "0b31b9a2961925c9"
+    },
+    {
+      "id": "sj-factoryhelper-1.4.1",
+      "name": "FactoryHelper",
+      "file": "FactoryHelper.zip",
+      "label": "FactoryHelper",
+      "version": "1.4.1",
+      "minimumVersion": "1.3.6",
+      "url": "https://gamebanana.com/mmdl/1663903",
+      "size": 8175682,
+      "xxHash": "e03c08ba54aba913"
+    },
+    {
+      "id": "sj-fancytileentities-1.6.2",
+      "name": "FancyTileEntities",
+      "file": "FancyTileEntities.zip",
+      "label": "FancyTileEntities",
+      "version": "1.6.2",
+      "minimumVersion": "1.6.2",
+      "url": "https://gamebanana.com/mmdl/1569312",
+      "size": 64653,
+      "xxHash": "c878c875f5aa7c14"
+    },
+    {
+      "id": "sj-femtohelper-1.16.9",
+      "name": "FemtoHelper",
+      "file": "FemtoHelper.zip",
+      "label": "FemtoHelper",
+      "version": "1.16.9",
+      "minimumVersion": "1.9.4",
+      "url": "https://gamebanana.com/mmdl/1927425",
+      "size": 11518677,
+      "xxHash": "15981db78794676e"
+    },
+    {
+      "id": "sj-flaglinesandsuch-1.6.80",
+      "name": "FlaglinesAndSuch",
+      "file": "FlaglinesAndSuch.zip",
+      "label": "FlaglinesAndSuch",
+      "version": "1.6.80",
+      "minimumVersion": "1.6.2",
+      "url": "https://gamebanana.com/mmdl/1792428",
+      "size": 700428,
+      "xxHash": "5f4270f1bb89e4dc"
+    },
+    {
+      "id": "sj-frosthelper-1.81.2",
+      "name": "FrostHelper",
+      "file": "FrostHelper.zip",
+      "label": "FrostHelper",
+      "version": "1.81.2",
+      "minimumVersion": "1.40.3",
+      "url": "https://gamebanana.com/mmdl/1889373",
+      "size": 1214494,
+      "xxHash": "2c8ce51b21eda8f2"
+    },
+    {
+      "id": "sj-furryhelper-1.0.6",
+      "name": "FurryHelper",
+      "file": "FurryHelper.zip",
+      "label": "FurryHelper",
+      "version": "1.0.6",
+      "minimumVersion": "1.0.6",
+      "url": "https://gamebanana.com/mmdl/865739",
+      "size": 15131,
+      "xxHash": "eb83d268d7fe2503"
+    },
+    {
+      "id": "sj-gravityhelper-1.2.33",
+      "name": "GravityHelper",
+      "file": "GravityHelper.zip",
+      "label": "GravityHelper",
+      "version": "1.2.33",
+      "minimumVersion": "1.1.36",
+      "url": "https://gamebanana.com/mmdl/1896911",
+      "size": 749634,
+      "xxHash": "cce22b8f5378097f"
+    },
+    {
+      "id": "sj-honlyhelper-1.7.5",
+      "name": "HonlyHelper",
+      "file": "HonlyHelper.zip",
+      "label": "HonlyHelper",
+      "version": "1.7.5",
+      "minimumVersion": "1.7.4",
+      "url": "https://gamebanana.com/mmdl/1274211",
+      "size": 1042358,
+      "xxHash": "63cb16d7e31df4d4"
+    },
+    {
+      "id": "sj-isagrabbag-1.7.3",
+      "name": "IsaGrabBag",
+      "file": "IsaGrabBag.zip",
+      "label": "IsaGrabBag",
+      "version": "1.7.3",
+      "minimumVersion": "1.6.12",
+      "url": "https://gamebanana.com/mmdl/1440334",
+      "size": 165166,
+      "xxHash": "4cf5445d787bb453"
+    },
+    {
+      "id": "sj-jackalhelper-1.7.7.1",
+      "name": "JackalHelper",
+      "file": "JackalHelper.zip",
+      "label": "JackalHelper",
+      "version": "1.7.7.1",
+      "minimumVersion": "1.6.8",
+      "url": "https://gamebanana.com/mmdl/1793572",
+      "size": 9984914,
+      "xxHash": "408982cdf050c9b9"
+    },
+    {
+      "id": "sj-junglehelper-1.4.11",
+      "name": "JungleHelper",
+      "file": "JungleHelper.zip",
+      "label": "JungleHelper",
+      "version": "1.4.11",
+      "minimumVersion": "1.1.4",
+      "url": "https://gamebanana.com/mmdl/1838638",
+      "size": 7584212,
+      "xxHash": "975e78f2ea35bfad"
+    },
+    {
+      "id": "sj-luacutscenes-0.2.13",
+      "name": "LuaCutscenes",
+      "file": "LuaCutscenes.zip",
+      "label": "LuaCutscenes",
+      "version": "0.2.13",
+      "minimumVersion": "0.2.7",
+      "url": "https://gamebanana.com/mmdl/1305773",
+      "size": 43788,
+      "xxHash": "482b756b4abdbaf3"
+    },
+    {
+      "id": "sj-lunatichelper-1.1.1",
+      "name": "LunaticHelper",
+      "file": "LunaticHelper.zip",
+      "label": "LunaticHelper",
+      "version": "1.1.1",
+      "minimumVersion": "1.1.1",
+      "url": "https://gamebanana.com/mmdl/466257",
+      "size": 931124,
+      "xxHash": "684181314d7be3d6"
+    },
+    {
+      "id": "sj-maxhelpinghand-1.40.12",
+      "name": "MaxHelpingHand",
+      "file": "MaxHelpingHand.zip",
+      "label": "MaxHelpingHand",
+      "version": "1.40.12",
+      "minimumVersion": "1.24.10",
+      "url": "https://gamebanana.com/mmdl/1897055",
+      "size": 964757,
+      "xxHash": "9ebd344b37756d67"
+    },
+    {
+      "id": "sj-memorialhelper-1.0.4",
+      "name": "memorialHelper",
+      "file": "memorialHelper.zip",
+      "label": "memorialHelper",
+      "version": "1.0.4",
+      "minimumVersion": "1.0.4",
+      "url": "https://gamebanana.com/mmdl/870370",
+      "size": 13965,
+      "xxHash": "328b779b6af5289d"
+    },
+    {
+      "id": "sj-moredasheline-1.7.1",
+      "name": "MoreDasheline",
+      "file": "MoreDasheline.zip",
+      "label": "MoreDasheline",
+      "version": "1.7.1",
+      "minimumVersion": "1.7.0",
+      "url": "https://gamebanana.com/mmdl/1329041",
+      "size": 21459,
+      "xxHash": "907d549bea281340"
+    },
+    {
+      "id": "sj-outbackhelper-1.7.3",
+      "name": "OutbackHelper",
+      "file": "OutbackHelper.zip",
+      "label": "OutbackHelper",
+      "version": "1.7.3",
+      "minimumVersion": "1.7.2",
+      "url": "https://gamebanana.com/mmdl/1115940",
+      "size": 46206,
+      "xxHash": "232e88c56dcd6c63"
+    },
+    {
+      "id": "sj-pandorasbox-1.0.49",
+      "name": "PandorasBox",
+      "file": "PandorasBox.zip",
+      "label": "PandorasBox",
+      "version": "1.0.49",
+      "minimumVersion": "1.0.46",
+      "url": "https://gamebanana.com/mmdl/1194329",
+      "size": 245309,
+      "xxHash": "f6fd42823a801f81"
+    },
+    {
+      "id": "sj-saferespawncrumble-1.2.1",
+      "name": "SafeRespawnCrumble",
+      "file": "SafeRespawnCrumble.zip",
+      "label": "SafeRespawnCrumble",
+      "version": "1.2.1",
+      "minimumVersion": "1.2.0",
+      "url": "https://gamebanana.com/mmdl/1691056",
+      "size": 19664,
+      "xxHash": "e3797157613744b4"
+    },
+    {
+      "id": "sj-sardine7-1.2.0",
+      "name": "Sardine7",
+      "file": "Sardine7.zip",
+      "label": "Sardine7",
+      "version": "1.2.0",
+      "minimumVersion": "1.1.4",
+      "url": "https://gamebanana.com/mmdl/1276221",
+      "size": 228761,
+      "xxHash": "ea35fe697468ab86"
+    },
+    {
+      "id": "sj-shroomhelper-1.2.10",
+      "name": "ShroomHelper",
+      "file": "ShroomHelper.zip",
+      "label": "ShroomHelper",
+      "version": "1.2.10",
+      "minimumVersion": "1.2.4",
+      "url": "https://gamebanana.com/mmdl/1361856",
+      "size": 1824703,
+      "xxHash": "97602735bef49da6"
+    },
+    {
+      "id": "sj-sorbethelper-1.9.2",
+      "name": "SorbetHelper",
+      "file": "SorbetHelper.zip",
+      "label": "SorbetHelper",
+      "version": "1.9.2",
+      "minimumVersion": "1.1.1",
+      "url": "https://gamebanana.com/mmdl/1697291",
+      "size": 387824,
+      "xxHash": "d264481f14480d98"
+    },
+    {
+      "id": "sj-spirialishelper-1.0.8",
+      "name": "SpirialisHelper",
+      "file": "SpirialisHelper.zip",
+      "label": "SpirialisHelper",
+      "version": "1.0.8",
+      "minimumVersion": "1.0.8",
+      "url": "https://gamebanana.com/mmdl/965693",
+      "size": 116013,
+      "xxHash": "4f3b825da1877960"
+    },
+    {
+      "id": "sj-twighelper-1.6.0",
+      "name": "TwigHelper",
+      "file": "TwigHelper.zip",
+      "label": "TwigHelper",
+      "version": "1.6.0",
+      "minimumVersion": "1.5.2",
+      "url": "https://gamebanana.com/mmdl/1294578",
+      "size": 293,
+      "xxHash": "f54ab2fd93db92c3"
+    },
+    {
+      "id": "sj-vivhelper-1.14.10",
+      "name": "VivHelper",
+      "file": "VivHelper.zip",
+      "label": "VivHelper",
+      "version": "1.14.10",
+      "minimumVersion": "1.11.1",
+      "url": "https://gamebanana.com/mmdl/1374906",
+      "size": 6543567,
+      "xxHash": "87ca6a10426860f2"
+    },
+    {
+      "id": "sj-vortexhelper-1.2.19",
+      "name": "VortexHelper",
+      "file": "VortexHelper.zip",
+      "label": "VortexHelper",
+      "version": "1.2.19",
+      "minimumVersion": "1.2.11",
+      "url": "https://gamebanana.com/mmdl/1368600",
+      "size": 2195976,
+      "xxHash": "4ae9e8fc75c0f24f"
+    },
+    {
+      "id": "sj-xaphanhelper-1.0.82",
+      "name": "XaphanHelper",
+      "file": "XaphanHelper.zip",
+      "label": "XaphanHelper",
+      "version": "1.0.82",
+      "minimumVersion": "1.0.54",
+      "url": "https://gamebanana.com/mmdl/1922150",
+      "size": 7194525,
+      "xxHash": "38a2124d236c0707"
+    },
+    {
+      "id": "sj-yetanotherhelper-1.2.5",
+      "name": "YetAnotherHelper",
+      "file": "YetAnotherHelper.zip",
+      "label": "YetAnotherHelper",
+      "version": "1.2.5",
+      "minimumVersion": "1.2.4",
+      "url": "https://gamebanana.com/mmdl/1182393",
+      "size": 53525,
+      "xxHash": "002dad0a7bd327ab"
+    }
+  ],
+  "gyms": {
+    "prologue": {
+      "label": "Prologue",
+      "sid": "StrawberryJam2021/0-Gyms/0-Prologue",
+      "module": {
+        "id": "sj-gym-autostart-prologue-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Prologue Gym start module",
+        "url": "./mods/MapAutoStart-prologue.zip",
+        "size": 3331,
+        "sha256": "e10f4846f20a1851fbdcd26bb70fbb3a464eaeba1f99a89ac10559552a83d651"
+      }
+    },
+    "beginner": {
+      "label": "Beginner",
+      "sid": "StrawberryJam2021/0-Gyms/1-Beginner",
+      "module": {
+        "id": "sj-gym-autostart-beginner-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Beginner Gym start module",
+        "url": "./mods/MapAutoStart-beginner.zip",
+        "size": 3331,
+        "sha256": "ebc144e0d43ca8771b41e73c712574aef73d77d0291961d4dcd1c472d146c408"
+      }
+    },
+    "intermediate": {
+      "label": "Intermediate",
+      "sid": "StrawberryJam2021/0-Gyms/2-Intermediate",
+      "module": {
+        "id": "sj-gym-autostart-intermediate-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Intermediate Gym start module",
+        "url": "./mods/MapAutoStart-intermediate.zip",
+        "size": 3333,
+        "sha256": "c9d2a12bda7978b6745aeaef7b35394673eedf3ed307774860afc77badfaf46e"
+      }
+    },
+    "advanced": {
+      "label": "Advanced",
+      "sid": "StrawberryJam2021/0-Gyms/3-Advanced",
+      "module": {
+        "id": "sj-gym-autostart-advanced-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Advanced Gym start module",
+        "url": "./mods/MapAutoStart-advanced.zip",
+        "size": 3336,
+        "sha256": "488fef76e024cd4081a49c11f34751e2746a7f605491e15714ad7395d923d20f"
+      }
+    },
+    "expert": {
+      "label": "Expert",
+      "sid": "StrawberryJam2021/0-Gyms/4-Expert",
+      "module": {
+        "id": "sj-gym-autostart-expert-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Expert Gym start module",
+        "url": "./mods/MapAutoStart-expert.zip",
+        "size": 3331,
+        "sha256": "ce91aaeea3163fe43689357c9a1e39e6090afc824dccf49735d3bf8a2337fbea"
+      }
+    },
+    "grandmaster": {
+      "label": "Grandmaster",
+      "sid": "StrawberryJam2021/0-Gyms/5-Grandmaster",
+      "module": {
+        "id": "sj-gym-autostart-grandmaster-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Grandmaster Gym start module",
+        "url": "./mods/MapAutoStart-grandmaster.zip",
+        "size": 3333,
+        "sha256": "1975521e7f77b388cd1316406b9eecef15f79c8238f4ce0bed5dc6f4aba6c6ad"
+      }
+    }
+  }
+}

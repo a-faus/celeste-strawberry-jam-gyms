@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101326">
+  <title>Celeste: Strawberry Jam Gym</title>
+  <link rel="icon" href="./app.webp">
+  <link rel="stylesheet" href="./assets/app-C4OZP-O4.css">
+  <link rel="stylesheet" href="./public.css">
+  <script>window.coi={quiet:true,coepCredentialless:()=>false};</script>
+  <script src="./coi-serviceworker.js"></script>
+</head>
+<body class="celeste-theme">
+  <div id="app"></div>
+  <div id="startup">
+    <main class="card">
+      <p class="eyebrow">CELESTE: STRAWBERRY JAM</p>
+      <h1 id="title">Preparing your gym</h1>
+      <p id="status" role="status" aria-live="polite">Checking browser support…</p>
+      <progress id="progress" max="100" value="0"></progress>
+      <p class="small">Play starts Celeste and enters the selected Strawberry Jam gym automatically. The launcher fetches the official Strawberry Jam map pack and its 51 listed requirements, along with the shared Celeste browser files. On a new browser profile, the mod archives add about 1.2 GB of downloads. Existing Celeste browser data and local progress stay in your browser profile. No local Celeste installation is needed.</p>
+      <p class="small">Keep this tab open during setup. The game runs locally in the browser after its files are installed. This launcher does not upload or synchronize save files.</p>
+      <button id="select-celeste-exe" class="button" type="button" style="display:none">Select Celeste file manually</button>
+      <input id="celeste-exe" type="file" accept=".dll,.exe,application/vnd.microsoft.portable-executable" style="display:none" />
+      <button id="retry" class="button">Try again</button>
+      <a href="./index.html">Back to Strawberry Jam gyms</a>
+    </main>
+  </div>
+  <script type="module" src="./public-boot.mjs?strawberry-jam-gyms-v1"></script>
+</body>
+</html>
