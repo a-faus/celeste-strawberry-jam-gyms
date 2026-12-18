@@ -415,8 +415,8 @@ async function installOfficialMod(modsFolder, legacyMods, pkg, index, count) {
     ? `Downloading the ${DISPLAY_NAME} map from its listed source…`
     : `Downloading required helper ${index} of ${count - 1}: ${pkg.label}…`;
   let response;
-  try { response = await fetch(pkg.url, {cache:'no-cache'}); }
-  catch (error) { throw new Error(`Could not reach the listed ${pkg.label} source at ${pkg.url}: ${error?.message || String(error)}`); }
+  try { response = await fetch(pkg.downloadUrl, {cache:'no-cache'}); }
+  catch (error) { throw new Error(`Could not reach the official ${pkg.label} download at ${pkg.downloadUrl}: ${error?.message || String(error)}`); }
   if (!response.ok) throw new Error(`${pkg.label} download failed (${response.status}). Please retry.`);
   const bytes = await response.arrayBuffer();
   if (bytes.byteLength !== pkg.size) throw new Error(`${pkg.label} download was incomplete. Please retry.`);

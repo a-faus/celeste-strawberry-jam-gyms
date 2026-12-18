@@ -13,7 +13,8 @@
       "minimumVersion": "1.0.13",
       "url": "https://gamebanana.com/mmdl/1823799",
       "size": 94225580,
-      "xxHash": "4a5ee81c42b7e433"
+      "xxHash": "4a5ee81c42b7e433",
+      "downloadUrl": "https://files.gamebanana.com/mods/strawberryjammappack_v1013.zip"
     },
     {
       "id": "sj-strawberryjam2021assets-1.0.1",
@@ -24,7 +25,8 @@
       "minimumVersion": "1.0.1",
       "url": "https://gamebanana.com/mmdl/941090",
       "size": 91062907,
-      "xxHash": "d4dfd9d42f168c10"
+      "xxHash": "d4dfd9d42f168c10",
+      "downloadUrl": "https://files.gamebanana.com/mods/strawberryjamassets_v101.zip"
     },
     {
       "id": "sj-strawberryjam2021audioa-1.0.4",
@@ -35,7 +37,8 @@
       "minimumVersion": "1.0.4",
       "url": "https://gamebanana.com/mmdl/1060720",
       "size": 318011755,
-      "xxHash": "acb91335b7aa0b99"
+      "xxHash": "acb91335b7aa0b99",
+      "downloadUrl": "https://files.gamebanana.com/mods/strawberryjamaudioa_v104_66276.zip"
     },
     {
       "id": "sj-strawberryjam2021audiob-1.0.0",
@@ -46,7 +49,8 @@
       "minimumVersion": "1.0.0",
       "url": "https://gamebanana.com/mmdl/937262",
       "size": 318382262,
-      "xxHash": "73ef9516663cda66"
+      "xxHash": "73ef9516663cda66",
+      "downloadUrl": "https://files.gamebanana.com/mods/strawberryjamaudiob_v100.zip"
     },
     {
       "id": "sj-strawberryjam2021audioc-1.0.1",
@@ -57,7 +61,8 @@
       "minimumVersion": "1.0.1",
       "url": "https://gamebanana.com/mmdl/1060721",
       "size": 317738998,
-      "xxHash": "3b296c7031db52ba"
+      "xxHash": "3b296c7031db52ba",
+      "downloadUrl": "https://files.gamebanana.com/mods/strawberryjamaudioc_v101_3f26b.zip"
     },
     {
       "id": "sj-adventurehelper-1.6.0",
@@ -68,7 +73,8 @@
       "minimumVersion": "1.5.8",
       "url": "https://gamebanana.com/mmdl/1274886",
       "size": 88955,
-      "xxHash": "0b8a1cbdd6e54a9b"
+      "xxHash": "0b8a1cbdd6e54a9b",
+      "downloadUrl": "https://files.gamebanana.com/mods/adventurehelper_v160.zip"
     },
     {
       "id": "sj-anonhelper-1.1.1",
@@ -79,7 +85,8 @@
       "minimumVersion": "1.0.9",
       "url": "https://gamebanana.com/mmdl/1274894",
       "size": 322423,
-      "xxHash": "bdcce187c9e25780"
+      "xxHash": "bdcce187c9e25780",
+      "downloadUrl": "https://files.gamebanana.com/mods/anonhelper_v111.zip"
     },
     {
       "id": "sj-batteries-1.1.4",
@@ -90,7 +97,8 @@
       "minimumVersion": "1.1.3",
       "url": "https://gamebanana.com/mmdl/1148461",
       "size": 94600,
-      "xxHash": "18045f1ed3aab7a0"
+      "xxHash": "18045f1ed3aab7a0",
+      "downloadUrl": "https://files.gamebanana.com/mods/batteries_v114.zip"
     },
     {
       "id": "sj-bgswitch-1.2.2",
@@ -101,7 +109,8 @@
       "minimumVersion": "1.2.2",
       "url": "https://gamebanana.com/mmdl/868929",
       "size": 29096,
-      "xxHash": "c59aa5bd3873b657"
+      "xxHash": "c59aa5bd3873b657",
+      "downloadUrl": "https://files.gamebanana.com/mods/bgswitch_v122.zip"
     },
     {
       "id": "sj-bouncehelper-1.14.1",
@@ -112,7 +121,8 @@
       "minimumVersion": "1.6.2",
       "url": "https://gamebanana.com/mmdl/1795363",
       "size": 430162,
-      "xxHash": "3c9bef3ab13a7034"
+      "xxHash": "3c9bef3ab13a7034",
+      "downloadUrl": "https://files.gamebanana.com/mods/bouncehelper_e1676.zip"
     },
     {
       "id": "sj-brokemiahelper-1.8.5",
@@ -123,7 +133,8 @@
       "minimumVersion": "1.7.2",
       "url": "https://gamebanana.com/mmdl/1562484",
       "size": 386366,
-      "xxHash": "1a76f617f3fa0d57"
+      "xxHash": "1a76f617f3fa0d57",
+      "downloadUrl": "https://files.gamebanana.com/mods/brokemiahelper_d9e46.zip"
     },
     {
       "id": "sj-canyonhelper-1.1.6",
@@ -134,7 +145,8 @@
       "minimumVersion": "1.1.4",
       "url": "https://gamebanana.com/mmdl/1652821",
       "size": 4454892,
-      "xxHash": "c5a0133a97b6f250"
+      "xxHash": "c5a0133a97b6f250",
+      "downloadUrl": "https://files.gamebanana.com/mods/canyonhelper_v116.zip"
     },
     {
       "id": "sj-cavernhelper-1.3.7",
@@ -145,7 +157,8 @@
       "minimumVersion": "1.3.6",
       "url": "https://gamebanana.com/mmdl/1115585",
       "size": 133823,
-      "xxHash": "c8e0354f3a424f51"
+      "xxHash": "c8e0354f3a424f51",
+      "downloadUrl": "https://files.gamebanana.com/mods/cavernhelper_v137.zip"
     },
     {
       "id": "sj-cherryhelper-1.8.2",
@@ -156,7 +169,8 @@
       "minimumVersion": "1.7.1",
       "url": "https://gamebanana.com/mmdl/1471329",
       "size": 1344762,
-      "xxHash": "3ea953a8801652a0"
+      "xxHash": "3ea953a8801652a0",
+      "downloadUrl": "https://files.gamebanana.com/mods/cherryhelper_v182.zip"
     },
     {
       "id": "sj-collabutils2-1.13.7",
@@ -167,7 +181,8 @@
       "minimumVersion": "1.10.11",
       "url": "https://gamebanana.com/mmdl/1914290",
       "size": 5407794,
-      "xxHash": "8abf600a28e9fe3f"
+      "xxHash": "8abf600a28e9fe3f",
+      "downloadUrl": "https://files.gamebanana.com/mods/collabutils2-b388e871.zip"
     },
     {
       "id": "sj-coloredlights-1.2.0",
@@ -178,7 +193,8 @@
       "minimumVersion": "1.1.2",
       "url": "https://gamebanana.com/mmdl/1286483",
       "size": 200,
-      "xxHash": "ccbc64f7f8deff5d"
+      "xxHash": "ccbc64f7f8deff5d",
+      "downloadUrl": "https://files.gamebanana.com/mods/coloredlights120.zip"
     },
     {
       "id": "sj-communalhelper-1.25.10",
@@ -189,7 +205,8 @@
       "minimumVersion": "1.14.5",
       "url": "https://gamebanana.com/mmdl/1834781",
       "size": 20252005,
-      "xxHash": "086cc99978ed1933"
+      "xxHash": "086cc99978ed1933",
+      "downloadUrl": "https://files.gamebanana.com/mods/communalhelper-v12510.zip"
     },
     {
       "id": "sj-contorthelper-1.5.5",
@@ -200,7 +217,8 @@
       "minimumVersion": "1.5.5",
       "url": "https://gamebanana.com/mmdl/544071",
       "size": 140727,
-      "xxHash": "075ac8f66079dc61"
+      "xxHash": "075ac8f66079dc61",
+      "downloadUrl": "https://files.gamebanana.com/mods/contorthelper-155_0619e.zip"
     },
     {
       "id": "sj-crystallinehelper-1.17.3",
@@ -211,7 +229,8 @@
       "minimumVersion": "1.14.0",
       "url": "https://gamebanana.com/mmdl/1821251",
       "size": 659906,
-      "xxHash": "01f0eaca9fde921b"
+      "xxHash": "01f0eaca9fde921b",
+      "downloadUrl": "https://files.gamebanana.com/mods/crystallinehelper.zip"
     },
     {
       "id": "sj-disposabletheo-1.0.6",
@@ -222,7 +241,8 @@
       "minimumVersion": "1.0.6",
       "url": "https://gamebanana.com/mmdl/929736",
       "size": 12901,
-      "xxHash": "c5fad1d2fbadd0a6"
+      "xxHash": "c5fad1d2fbadd0a6",
+      "downloadUrl": "https://files.gamebanana.com/mods/disposabletheo_0a689.zip"
     },
     {
       "id": "sj-djmaphelper-1.13.4",
@@ -233,7 +253,8 @@
       "minimumVersion": "1.13.2",
       "url": "https://gamebanana.com/mmdl/1036311",
       "size": 433079,
-      "xxHash": "4a4929ba32ffc38b"
+      "xxHash": "4a4929ba32ffc38b",
+      "downloadUrl": "https://files.gamebanana.com/mods/djmaphelper_v1134.zip"
     },
     {
       "id": "sj-eeveehelper-1.12.6",
@@ -244,7 +265,8 @@
       "minimumVersion": "1.5.3",
       "url": "https://gamebanana.com/mmdl/1805368",
       "size": 220091,
-      "xxHash": "fda3cbe853c3662d"
+      "xxHash": "fda3cbe853c3662d",
+      "downloadUrl": "https://files.gamebanana.com/mods/eeveehelper_v1126_4c307.zip"
     },
     {
       "id": "sj-emhelper-1.3.0",
@@ -255,7 +277,8 @@
       "minimumVersion": "1.2.1",
       "url": "https://gamebanana.com/mmdl/1276766",
       "size": 186110,
-      "xxHash": "e6ee4a9e1c495090"
+      "xxHash": "e6ee4a9e1c495090",
+      "downloadUrl": "https://files.gamebanana.com/mods/emhelper_v130.zip"
     },
     {
       "id": "sj-extendedvariantmode-0.51.3",
@@ -266,7 +289,8 @@
       "minimumVersion": "0.26.9",
       "url": "https://gamebanana.com/mmdl/1914263",
       "size": 506228,
-      "xxHash": "0b31b9a2961925c9"
+      "xxHash": "0b31b9a2961925c9",
+      "downloadUrl": "https://files.gamebanana.com/mods/extendedvariantmode-74db130a.zip"
     },
     {
       "id": "sj-factoryhelper-1.4.1",
@@ -277,7 +301,8 @@
       "minimumVersion": "1.3.6",
       "url": "https://gamebanana.com/mmdl/1663903",
       "size": 8175682,
-      "xxHash": "e03c08ba54aba913"
+      "xxHash": "e03c08ba54aba913",
+      "downloadUrl": "https://files.gamebanana.com/mods/factoryhelper_141.zip"
     },
     {
       "id": "sj-fancytileentities-1.6.2",
@@ -288,7 +313,8 @@
       "minimumVersion": "1.6.2",
       "url": "https://gamebanana.com/mmdl/1569312",
       "size": 64653,
-      "xxHash": "c878c875f5aa7c14"
+      "xxHash": "c878c875f5aa7c14",
+      "downloadUrl": "https://files.gamebanana.com/mods/fancytileentities.zip"
     },
     {
       "id": "sj-femtohelper-1.16.9",
@@ -299,7 +325,8 @@
       "minimumVersion": "1.9.4",
       "url": "https://gamebanana.com/mmdl/1927425",
       "size": 11518677,
-      "xxHash": "15981db78794676e"
+      "xxHash": "15981db78794676e",
+      "downloadUrl": "https://files.gamebanana.com/mods/femtohelper_98a3d.zip"
     },
     {
       "id": "sj-flaglinesandsuch-1.6.80",
@@ -310,7 +337,8 @@
       "minimumVersion": "1.6.2",
       "url": "https://gamebanana.com/mmdl/1792428",
       "size": 700428,
-      "xxHash": "5f4270f1bb89e4dc"
+      "xxHash": "5f4270f1bb89e4dc",
+      "downloadUrl": "https://files.gamebanana.com/mods/flaglinesandsuch_1_6_80.zip"
     },
     {
       "id": "sj-frosthelper-1.81.2",
@@ -321,7 +349,8 @@
       "minimumVersion": "1.40.3",
       "url": "https://gamebanana.com/mmdl/1889373",
       "size": 1214494,
-      "xxHash": "2c8ce51b21eda8f2"
+      "xxHash": "2c8ce51b21eda8f2",
+      "downloadUrl": "https://files.gamebanana.com/mods/frosthelper1812.zip"
     },
     {
       "id": "sj-furryhelper-1.0.6",
@@ -332,7 +361,8 @@
       "minimumVersion": "1.0.6",
       "url": "https://gamebanana.com/mmdl/865739",
       "size": 15131,
-      "xxHash": "eb83d268d7fe2503"
+      "xxHash": "eb83d268d7fe2503",
+      "downloadUrl": "https://files.gamebanana.com/mods/furryhelper_v106.zip"
     },
     {
       "id": "sj-gravityhelper-1.2.33",
@@ -343,7 +373,8 @@
       "minimumVersion": "1.1.36",
       "url": "https://gamebanana.com/mmdl/1896911",
       "size": 749634,
-      "xxHash": "cce22b8f5378097f"
+      "xxHash": "cce22b8f5378097f",
+      "downloadUrl": "https://files.gamebanana.com/mods/gravityhelper_1233.zip"
     },
     {
       "id": "sj-honlyhelper-1.7.5",
@@ -354,7 +385,8 @@
       "minimumVersion": "1.7.4",
       "url": "https://gamebanana.com/mmdl/1274211",
       "size": 1042358,
-      "xxHash": "63cb16d7e31df4d4"
+      "xxHash": "63cb16d7e31df4d4",
+      "downloadUrl": "https://files.gamebanana.com/mods/honlyhelper_v175.zip"
     },
     {
       "id": "sj-isagrabbag-1.7.3",
@@ -365,7 +397,8 @@
       "minimumVersion": "1.6.12",
       "url": "https://gamebanana.com/mmdl/1440334",
       "size": 165166,
-      "xxHash": "4cf5445d787bb453"
+      "xxHash": "4cf5445d787bb453",
+      "downloadUrl": "https://files.gamebanana.com/mods/isagrabbag_v173.zip"
     },
     {
       "id": "sj-jackalhelper-1.7.7.1",
@@ -376,7 +409,8 @@
       "minimumVersion": "1.6.8",
       "url": "https://gamebanana.com/mmdl/1793572",
       "size": 9984914,
-      "xxHash": "408982cdf050c9b9"
+      "xxHash": "408982cdf050c9b9",
+      "downloadUrl": "https://files.gamebanana.com/mods/jackalhelper_1771_pub.zip"
     },
     {
       "id": "sj-junglehelper-1.4.11",
@@ -387,7 +421,8 @@
       "minimumVersion": "1.1.4",
       "url": "https://gamebanana.com/mmdl/1838638",
       "size": 7584212,
-      "xxHash": "975e78f2ea35bfad"
+      "xxHash": "975e78f2ea35bfad",
+      "downloadUrl": "https://files.gamebanana.com/mods/junglehelper-bb1c1cce.zip"
     },
     {
       "id": "sj-luacutscenes-0.2.13",
@@ -398,7 +433,8 @@
       "minimumVersion": "0.2.7",
       "url": "https://gamebanana.com/mmdl/1305773",
       "size": 43788,
-      "xxHash": "482b756b4abdbaf3"
+      "xxHash": "482b756b4abdbaf3",
+      "downloadUrl": "https://files.gamebanana.com/mods/luacutscenes_b0958.zip"
     },
     {
       "id": "sj-lunatichelper-1.1.1",
@@ -409,7 +445,8 @@
       "minimumVersion": "1.1.1",
       "url": "https://gamebanana.com/mmdl/466257",
       "size": 931124,
-      "xxHash": "684181314d7be3d6"
+      "xxHash": "684181314d7be3d6",
+      "downloadUrl": "https://files.gamebanana.com/mods/lunatichelper-111_eeddc.zip"
     },
     {
       "id": "sj-maxhelpinghand-1.40.12",
@@ -420,7 +457,8 @@
       "minimumVersion": "1.24.10",
       "url": "https://gamebanana.com/mmdl/1897055",
       "size": 964757,
-      "xxHash": "9ebd344b37756d67"
+      "xxHash": "9ebd344b37756d67",
+      "downloadUrl": "https://files.gamebanana.com/mods/maddiehelpinghand-b35f42c2.zip"
     },
     {
       "id": "sj-memorialhelper-1.0.4",
@@ -431,7 +469,8 @@
       "minimumVersion": "1.0.4",
       "url": "https://gamebanana.com/mmdl/870370",
       "size": 13965,
-      "xxHash": "328b779b6af5289d"
+      "xxHash": "328b779b6af5289d",
+      "downloadUrl": "https://files.gamebanana.com/tools/memorialhelper_v104.zip"
     },
     {
       "id": "sj-moredasheline-1.7.1",
@@ -442,7 +481,8 @@
       "minimumVersion": "1.7.0",
       "url": "https://gamebanana.com/mmdl/1329041",
       "size": 21459,
-      "xxHash": "907d549bea281340"
+      "xxHash": "907d549bea281340",
+      "downloadUrl": "https://files.gamebanana.com/mods/moredasheline171.zip"
     },
     {
       "id": "sj-outbackhelper-1.7.3",
@@ -453,7 +493,8 @@
       "minimumVersion": "1.7.2",
       "url": "https://gamebanana.com/mmdl/1115940",
       "size": 46206,
-      "xxHash": "232e88c56dcd6c63"
+      "xxHash": "232e88c56dcd6c63",
+      "downloadUrl": "https://files.gamebanana.com/mods/outbackhelper_v173.zip"
     },
     {
       "id": "sj-pandorasbox-1.0.49",
@@ -464,7 +505,8 @@
       "minimumVersion": "1.0.46",
       "url": "https://gamebanana.com/mmdl/1194329",
       "size": 245309,
-      "xxHash": "f6fd42823a801f81"
+      "xxHash": "f6fd42823a801f81",
+      "downloadUrl": "https://files.gamebanana.com/mods/pandorasbox_be3f8.zip"
     },
     {
       "id": "sj-saferespawncrumble-1.2.1",
@@ -475,7 +517,8 @@
       "minimumVersion": "1.2.0",
       "url": "https://gamebanana.com/mmdl/1691056",
       "size": 19664,
-      "xxHash": "e3797157613744b4"
+      "xxHash": "e3797157613744b4",
+      "downloadUrl": "https://files.gamebanana.com/mods/saferespawncrumble-a332e77f.zip"
     },
     {
       "id": "sj-sardine7-1.2.0",
@@ -486,7 +529,8 @@
       "minimumVersion": "1.1.4",
       "url": "https://gamebanana.com/mmdl/1276221",
       "size": 228761,
-      "xxHash": "ea35fe697468ab86"
+      "xxHash": "ea35fe697468ab86",
+      "downloadUrl": "https://files.gamebanana.com/mods/sardine7_120.zip"
     },
     {
       "id": "sj-shroomhelper-1.2.10",
@@ -497,7 +541,8 @@
       "minimumVersion": "1.2.4",
       "url": "https://gamebanana.com/mmdl/1361856",
       "size": 1824703,
-      "xxHash": "97602735bef49da6"
+      "xxHash": "97602735bef49da6",
+      "downloadUrl": "https://files.gamebanana.com/mods/shroomhelper_v1210.zip"
     },
     {
       "id": "sj-sorbethelper-1.9.2",
@@ -508,7 +553,8 @@
       "minimumVersion": "1.1.1",
       "url": "https://gamebanana.com/mmdl/1697291",
       "size": 387824,
-      "xxHash": "d264481f14480d98"
+      "xxHash": "d264481f14480d98",
+      "downloadUrl": "https://files.gamebanana.com/mods/sorbethelper_1_9_2.zip"
     },
     {
       "id": "sj-spirialishelper-1.0.8",
@@ -519,7 +565,8 @@
       "minimumVersion": "1.0.8",
       "url": "https://gamebanana.com/mmdl/965693",
       "size": 116013,
-      "xxHash": "4f3b825da1877960"
+      "xxHash": "4f3b825da1877960",
+      "downloadUrl": "https://files.gamebanana.com/mods/spirialishelper109.zip"
     },
     {
       "id": "sj-twighelper-1.6.0",
@@ -530,7 +577,8 @@
       "minimumVersion": "1.5.2",
       "url": "https://gamebanana.com/mmdl/1294578",
       "size": 293,
-      "xxHash": "f54ab2fd93db92c3"
+      "xxHash": "f54ab2fd93db92c3",
+      "downloadUrl": "https://files.gamebanana.com/mods/twighelper160.zip"
     },
     {
       "id": "sj-vivhelper-1.14.10",
@@ -541,7 +589,8 @@
       "minimumVersion": "1.11.1",
       "url": "https://gamebanana.com/mmdl/1374906",
       "size": 6543567,
-      "xxHash": "87ca6a10426860f2"
+      "xxHash": "87ca6a10426860f2",
+      "downloadUrl": "https://files.gamebanana.com/mods/vivhelper.zip"
     },
     {
       "id": "sj-vortexhelper-1.2.19",
@@ -552,7 +601,8 @@
       "minimumVersion": "1.2.11",
       "url": "https://gamebanana.com/mmdl/1368600",
       "size": 2195976,
-      "xxHash": "4ae9e8fc75c0f24f"
+      "xxHash": "4ae9e8fc75c0f24f",
+      "downloadUrl": "https://files.gamebanana.com/mods/vortexhelper_v1219.zip"
     },
     {
       "id": "sj-xaphanhelper-1.0.82",
@@ -563,7 +613,8 @@
       "minimumVersion": "1.0.54",
       "url": "https://gamebanana.com/mmdl/1922150",
       "size": 7194525,
-      "xxHash": "38a2124d236c0707"
+      "xxHash": "38a2124d236c0707",
+      "downloadUrl": "https://files.gamebanana.com/mods/xaphanhelper_a6dd4.zip"
     },
     {
       "id": "sj-yetanotherhelper-1.2.5",
@@ -574,7 +625,8 @@
       "minimumVersion": "1.2.4",
       "url": "https://gamebanana.com/mmdl/1182393",
       "size": 53525,
-      "xxHash": "002dad0a7bd327ab"
+      "xxHash": "002dad0a7bd327ab",
+      "downloadUrl": "https://files.gamebanana.com/mods/yetanotherhelper125.zip"
     }
   ],
   "gyms": {

@@ -2,3 +2,5 @@
 /public-site/data/*.bin
 *.sav
 Saves/
+__pycache__/
+*.py[cod]

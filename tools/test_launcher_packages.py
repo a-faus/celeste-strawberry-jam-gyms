@@ -104,6 +104,7 @@ def main() -> None:
     for item in packages:
         update = update_catalog[item["name"]]
         assert item["url"] == update["URL"] and "/mmdl/" in item["url"]
+        assert item["downloadUrl"].startswith("https://files.gamebanana.com/")
         assert item["version"] == str(update["Version"])
         assert item["size"] == int(update["Size"])
         assert item["xxHash"] == update["xxHash"][0].lower()

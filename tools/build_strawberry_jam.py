@@ -9,6 +9,9 @@ import argparse
 import json
 import re
 import subprocess
+import urllib.error
+import urllib.parse
+import urllib.request
 import zipfile
 from pathlib import Path
 
@@ -20,6 +23,42 @@ GYMS = [
     ("expert", "Expert", "4-Expert"),
     ("grandmaster", "Grandmaster", "5-Grandmaster"),
 ]
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+def cors_download_url(source_url: str) -> str:
+    """Resolve GameBanana's first CDN hop for browser CORS compatibility.
+
+    MMDL links currently add an extra redirect through a host without an
+    Access-Control-Allow-Origin header. The first `files.gamebanana.com`
+    redirect has CORS headers and leads to the same official file cache.
+    """
+    request = urllib.request.Request(
+        source_url,
+        method="HEAD",
+        headers={
+            "Origin": "https://a-faus.github.io",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/125 Safari/537.36",
+        },
+    )
+    opener = urllib.request.build_opener(_NoRedirect())
+    try:
+        response = opener.open(request, timeout=30)
+    except urllib.error.HTTPError as error:
+        response = error
+    location = response.headers.get("Location")
+    allow_origin = response.headers.get("Access-Control-Allow-Origin")
+    if response.code not in {301, 302, 303, 307, 308} or not location:
+        raise ValueError(f"Official package URL did not return a CDN redirect: {source_url}")
+    resolved = urllib.parse.urljoin(source_url, location)
+    host = urllib.parse.urlparse(resolved).hostname or ""
+    if host != "files.gamebanana.com" or allow_origin not in {"*", "https://a-faus.github.io"}:
+        raise ValueError(f"Official package URL has no browser-readable CDN redirect: {source_url}")
+    return resolved
 
 
 def semver(value: str) -> tuple[int, ...]:
@@ -64,6 +103,7 @@ def build_manifest(source_zip: Path, update_yaml: Path) -> dict:
             "version": version,
             "minimumVersion": required_version,
             "url": update["URL"],
+            "downloadUrl": cors_download_url(update["URL"]),
             "size": size,
             "xxHash": xxhash[0].lower(),
         })
